@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Operações com Números</title>
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+    <h2>Operações com Números</h2>
+    <form method="post" action="./pages/operação.php">
+        <label for="numero">Digite um número:</label>
+        <input type="number" name="numero" id="numero" required>
+ 
+        <label for="operacao">Escolha a operação:</label>
+        <select name="operacao" id="operacao">
+            <option value="adicao">Adição</option>
+            <option value="subtracao">Subtração</option>
+        </select>
+ 
+        <input type="submit" value="Calcular">
